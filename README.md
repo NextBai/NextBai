@@ -55,14 +55,16 @@
 
 | 倉庫 | 說明 |
 | --- | --- |
-| [genai-w9-ai-ledger](https://github.com/NextBai/genai-w9-ai-ledger) | 生成式 AI 課程第九週：純前端記帳網站，含 `AGENTS.md` 協作規則。 |
-| [genai-w9-llm-wiki-site](https://github.com/NextBai/genai-w9-llm-wiki-site) | 生成式 AI 課程第九週：LLM Wiki 入門互動靜態網站，含論文筆記與自我測驗。 |
-| [genai-w10-llm-wiki](https://github.com/NextBai/genai-w10-llm-wiki) | 生成式 AI 課程第十週：五篇 agent 論文的知識庫與教學簡報。 |
+| `genai-w9-ai-ledger` | 生成式 AI 課程第九週：純前端記帳網站，含 `AGENTS.md` 協作規則。 |
+| `genai-w9-llm-wiki-site` | 生成式 AI 課程第九週：LLM Wiki 入門互動靜態網站，含論文筆記與自我測驗。 |
+| `genai-w10-llm-wiki` | 生成式 AI 課程第十週：五篇 agent 論文的知識庫與教學簡報。 |
 | [2025_Introduction_to_Interaction](https://github.com/NextBai/2025_Introduction_to_Interaction) | 互動概論選修：Arduino 與 Processing 的逐週練習程式。 |
 | [2024graphicsb](https://github.com/NextBai/2024graphicsb) | 2024 電腦圖學二乙組 OpenGL / GLUT 分週程式，含課程提供之程式骨架。 |
-| [2022cce](https://github.com/NextBai/2022cce) | 2022 C 語言課程的逐週課堂範例與操作筆記，內容含授課材料，非個人原創。 |
+| `2022cce` | 2022 C 語言課程的逐週課堂範例與操作筆記，內容含授課材料，非個人原創。 |
 | [messengerbot](https://github.com/NextBai/messengerbot) | 部署到 Render 的 Facebook Messenger Bot 最小範例模板，未維護、僅作模板；憑證應由環境注入。 |
-| [health_tracker](https://github.com/NextBai/health_tracker) | Flask 姿態與血壓追蹤網站，含 MediaPipe Pose 擷取與一個查詢用 MCP server。尚在早期、沒有 README，且處理健康資料——建議轉 private，因此在對外敘事裡不當作品呈現。 |
+| `health_tracker` | Flask 姿態與血壓追蹤網站，含 MediaPipe Pose 擷取與一個查詢用 MCP server。尚在早期、沒有 README，且處理健康資料——倉庫已轉為私有並歸檔，僅本人可見，因此在對外敘事裡不當作品呈現。 |
+
+> 2026-11-29 狀態更新：`genai-w9-ai-ledger`、`genai-w9-llm-wiki-site`、`genai-w10-llm-wiki`、`2022cce`、`health_tracker` 已轉為私有並歸檔，不再提供倉庫連結；`2024graphicsb`、`2025_Introduction_to_Interaction`、`messengerbot` 已設為唯讀歸檔，連結仍可公開檢視。
 
 ## 授權
 
