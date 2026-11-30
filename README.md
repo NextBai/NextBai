@@ -3,9 +3,9 @@
 海大資工所碩士生。做手語辨識與語音系統，從資料前處理、模型訓練到部署都自己走一遍。
 
 **網站：** [nextbai.github.io](https://nextbai.github.io/) — 著作、專案與時間線的完整敘事。
-這個頁面是倉庫索引；兩邊用同一套分層與驗證標籤，互相連結。
+這個頁面是倉庫索引；[個人學術網站](https://nextbai.github.io) 用同一套分層與驗證標籤，兩邊互相連結。
 
-> 這裡只列**公開的六個倉庫**。課程材料、團隊專題，以及尚未去識別的資料都已轉為私有，
+> 這裡只列**公開的九個倉庫**（2026-12-01 加入三個研究公開倉）。課程材料、團隊專題，以及尚未去識別的資料都已轉為私有，
 > 索引裡不給連結；它們的敘事仍可能出現在網站上，並在該處標明倉庫未公開。
 
 ## 怎麼讀這份索引
@@ -46,6 +46,9 @@
 | 倉庫 | 分層・驗證 | 說明 |
 | --- | --- | --- |
 | [Multi_SignView](https://github.com/NextBai/Multi_SignView) | T3 · 研究宣稱 | Rokid 眼鏡上的多模態手語識別：技術構想、特徵資料與可執行的擷取／融合腳本。2026-11-29 查證：預設管線目前只跑雙模態（`visual_features` 未接入），三模態結果尚未產出。與 `SignAR` 是同條技術線的前後繼，採連結敘事不做物理整併。 |
+| [chest-xray-radlora](https://github.com/NextBai/chest-xray-radlora) | T3 · 研究宣稱（頭號數字已重跑） | NIH ChestX-ray14 的 14 類多標籤分類：凍結 `microsoft/rad-dino` 骨幹插入 rank-16 LoRA。2026-11-30 查證：macro AUROC 0.84617 取自倉內 `eval_reproduce.json` 的 `reproduced_mean_auc`（官方 test split，25,596 張），與同 run 訓練記錄 0.8461682 相符，三份 `best.pt` 副本 SHA256 相同；2026-12-01 公開倉 40 項測試（核心 7＋推論 33）與 CI 實跑通過。_adapter 權重發布在 [Hugging Face](https://huggingface.co/LawrenceBai/radlora-chestxray14)。外部資料 seen／held-out AUROC 差距 0.0973 與 NIH 標籤雜訊都寫在正文；「超越官方 linear probe 0.8354」屬文件引用，未獨立重跑。 |
+| [cxr-grounded-report](https://github.com/NextBai/cxr-grounded-report) | T3 · 研究宣稱 | 「先偵測、再生成」的閘門式胸腔 X 光報告產生，文件誠實記錄架構天花板與四次失敗嘗試。2026-11-30 查證：500 張的結構分數逐檔比對一致；部署閘門門檻 0.0557／val AUC 0.9826 出自倉內校準檔，早期文件的 0.0425 與 ADR 的 AdamW 寫法（實作為 sklearn `LogisticRegression`）保留為勘誤而非覆寫。2026-12-01 核心 16 項＋推論 113 項測試通過；閘門權重在 [Hugging Face](https://huggingface.co/LawrenceBai/cxrxvlm-gate)。 |
+| [pcb-defect-detection](https://github.com/NextBai/pcb-defect-detection) | T3 · 研究宣稱 | RF-DETR-L 640 做 9 類 PCB 表面缺陷偵測，附 Flask 推論網頁。2026-11-30 查證：headline mAP@0.5:0.95 0.5397 出自倉內評估產物，訓練日誌峰值另列標明；資料集 DsPCBSD+ 查到正式出處（Figshare DOI `10.6084/m9.figshare.24970329.v1`、Scientific Data 11:811，CC BY 4.0）。2026-12-01 核心 7 項＋推論 8 項測試通過；權重在 [Hugging Face](https://huggingface.co/LawrenceBai/rfdetr-l-pcb-defect)。倉庫不含任何 PCB 影像，示範用的推論端刻意不接外部資料上傳。 |
 
 ## 轉為私有的六個倉庫（2026-11-29）
 
@@ -63,4 +66,5 @@
 - 含第三方資料或他人音影像的公開倉庫（`SignAR`、`Multi_SignView`）採
   **程式碼 MIT、資料與權重不在授權範圍**的寫法。
 - 轉為私有的六個倉庫不對外授權；其內容仍含課程材料或第三人資料，是否重新公開另行評估。
-- 另有進行中的私有研發倉庫（引擎線與胸腔研究線），不在公開組合裡。
+- `chest-xray-radlora`、`cxr-grounded-report` 衍生自 `microsoft/rad-dino`（MSRLA，僅研究用途）與 MedGemma（閘門僅為 769 參數的邏輯迴歸，不含上游權重），因此 Hugging Face 模型卡以 `license: other` 老實標明上游限制，倉庫內程式碼仍採 MIT；`pcb-defect-detection` 的 RF-DETR 權重為 Apache-2.0，資料集 DsPCBSD+ 採 CC BY 4.0 需署名，倉庫只放自產權重與程式碼、不放原始影像。
+- 另有進行中的私有研發倉庫（引擎線），不在公開組合裡；胸腔 X 光研究線已於 2026-12-01 以上面三個公開倉對外展示。
