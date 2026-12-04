@@ -25,7 +25,7 @@ Research systems and applied tools. The medical-imaging entries are research art
 D-FINE-X, ECDet-X, and RF-DETR-L fused with weighted box fusion at 2:2:1 on MDImageNet. The post-competition record keeps every refuted route in the repository.
 
 **Proof** — val macro mAP@0.5 **0.7659** · test submission 0.7416315 · 1,000-replicate bootstrap CI [+0.0019, +0.0122]
-**Try** — [Results board](https://huggingface.co/spaces/LawrenceBai/seatrash-results) · [Model weights](https://huggingface.co/LawrenceBai/seatrash-marine-debris) · [Code](https://github.com/NextBai/seatrash)
+**Try** — [Results board](https://huggingface.co/spaces/LawrenceBai/seatrash-results) · [Model weights](https://huggingface.co/LawrenceBai/seatrash) · [Code](https://github.com/NextBai/seatrash)
 
 ### 02 — BoardEye
 
@@ -33,7 +33,7 @@ D-FINE-X, ECDet-X, and RF-DETR-L fused with weighted box fusion at 2:2:1 on MDIm
 RF-DETR-L at 640, exported to ONNX and executed with ONNX Runtime Web (WebGPU first, WASM fallback). Images never leave the device.
 
 **Proof** — mAP@0.5:0.95 **0.5397** · mAP@0.5 0.8677 · 2,051 validation images
-**Try** — [Browser demo](https://huggingface.co/spaces/LawrenceBai/pcb-defect-demo) · [Results board](https://huggingface.co/spaces/LawrenceBai/pcb-defect-results) · [Model](https://huggingface.co/LawrenceBai/rfdetr-l-pcb-defect) · [Code](https://github.com/NextBai/boardeye)
+**Try** — [Browser demo](https://huggingface.co/spaces/LawrenceBai/boardeye-demo) · [Results board](https://huggingface.co/spaces/LawrenceBai/boardeye-results) · [Model](https://huggingface.co/LawrenceBai/boardeye) · [Code](https://github.com/NextBai/boardeye)
 
 ### 03 — ChestEye
 
@@ -41,7 +41,7 @@ RF-DETR-L at 640, exported to ONNX and executed with ONNX Runtime Web (WebGPU fi
 A RAD-DINO stage-1 gate plus seven YOLO26l detectors fused by WBF. The submission file stays in the repository for byte-level checks.
 
 **Proof** — private mAP@0.4 **0.274** · public 0.253 · +23% over the single-detector baseline
-**Try** — [Results board](https://huggingface.co/spaces/LawrenceBai/vinbigdata-results) · [Model](https://huggingface.co/LawrenceBai/vinbigdata-cxr-yolo26l) · [Code](https://github.com/NextBai/chesteye)
+**Try** — [Results board](https://huggingface.co/spaces/LawrenceBai/chesteye-results) · [Model](https://huggingface.co/LawrenceBai/chesteye) · [Code](https://github.com/NextBai/chesteye)
 
 ### 04 — ChestTag
 
@@ -49,7 +49,7 @@ A RAD-DINO stage-1 gate plus seven YOLO26l detectors fused by WBF. The submissio
 A frozen RAD-DINO backbone with rank-16 LoRA adapters and an attention-pooling head, trained on NIH ChestX-ray14.
 
 **Proof** — macro AUROC **0.8462** on the official 25,596-image test split
-**Try** — [Model](https://huggingface.co/LawrenceBai/radlora-chestxray14) · [Code](https://github.com/NextBai/chesttag)
+**Try** — [Model](https://huggingface.co/LawrenceBai/chesttag) · [Code](https://github.com/NextBai/chesttag)
 
 ### 05 — ChestNote
 
@@ -57,7 +57,7 @@ A frozen RAD-DINO backbone with rank-16 LoRA adapters and an attention-pooling h
 A 769-parameter gate short-circuits normal films; only studies that pass reach MedGemma for grounded report generation.
 
 **Proof** — structural score **78.0%** · gate-only 76.2% · 132 tests · four failed attempts documented
-**Try** — [Gate weights](https://huggingface.co/LawrenceBai/cxrxvlm-gate) · [Code](https://github.com/NextBai/chestnote)
+**Try** — [Gate weights](https://huggingface.co/LawrenceBai/chestnote-gate) · [Code](https://github.com/NextBai/chestnote)
 
 ### 06 — SignTalk
 
@@ -65,7 +65,7 @@ A 769-parameter gate short-circuits normal films; only studies that pass reach M
 MediaPipe crops the signer and extracts landmarks; MobileNetV3-Large RGB features and the landmark stream feed a BiGRU that returns five candidate words per sliding window. 15-class vocabulary.
 
 **Proof** — **15-Class** sign vocabulary · public Gradio Space, running
-**Try** — [Live demo](https://huggingface.co/spaces/LawrenceBai/SignAR) · [Code](https://github.com/NextBai/signtalk)
+**Try** — [Live demo](https://huggingface.co/spaces/LawrenceBai/signtalk) · [Code](https://github.com/NextBai/signtalk)
 
 ---
 
@@ -73,11 +73,11 @@ MediaPipe crops the signer and extracts landmarks; MobileNetV3-Large RGB feature
 
 | Demo | What you can do | Runtime |
 | --- | --- | --- |
-| [SignTalk](https://huggingface.co/spaces/LawrenceBai/SignAR) | Upload a sign-language clip and get predictions | Gradio |
-| [BoardEye browser demo](https://huggingface.co/spaces/LawrenceBai/pcb-defect-demo) | Run RF-DETR-L on your own image without uploading it | Static + ONNX Runtime Web |
+| [SignTalk](https://huggingface.co/spaces/LawrenceBai/signtalk) | Upload a sign-language clip and get predictions | Gradio |
+| [BoardEye browser demo](https://huggingface.co/spaces/LawrenceBai/boardeye-demo) | Run RF-DETR-L on your own image without uploading it | Static + ONNX Runtime Web |
 | [SeaTrash results](https://huggingface.co/spaces/LawrenceBai/seatrash-results) | Read the metric chain, per-class AP, and refuted routes | Static |
-| [BoardEye results](https://huggingface.co/spaces/LawrenceBai/pcb-defect-results) | Read the metric chain, per-class AP, and 11 archived paths | Static |
-| [ChestEye results](https://huggingface.co/spaces/LawrenceBai/vinbigdata-results) | Read the metric chain, submission checksums, and negative results | Static |
+| [BoardEye results](https://huggingface.co/spaces/LawrenceBai/boardeye-results) | Read the metric chain, per-class AP, and 11 archived paths | Static |
+| [ChestEye results](https://huggingface.co/spaces/LawrenceBai/chesteye-results) | Read the metric chain, submission checksums, and negative results | Static |
 
 ## Writing
 
