@@ -64,7 +64,7 @@ A 769-parameter gate short-circuits normal films; only studies that pass reach M
 **Sign-language recognition you can try in the browser.**
 MediaPipe crops the signer, ResNet and skeleton features feed a BiGRU, and a language model assembles the sentence. 15-class vocabulary.
 
-**Proof** — 15 classes · public Gradio Space, running
+**Proof** — **15-Class** sign vocabulary · public Gradio Space, running
 **Try** — [Live demo](https://huggingface.co/spaces/LawrenceBai/SignAR) · [Code](https://github.com/NextBai/SignAR)
 
 ---
