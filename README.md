@@ -83,6 +83,8 @@ MediaPipe crops the signer and extracts landmarks; MobileNetV3-Large RGB feature
 
 - **Marine Debris Detection: Three Detectors, One 0.7659** — English · [Medium](https://medium.com/@lawrens.pai/marine-debris-detection-three-detectors-one-0-7659-16fbc67ed6ad)
 - **34 類海廢偵測：0.7659 之後，我先去修了評估** — 中文 · [Medium](https://medium.com/@lawrens.pai/34-%E9%A1%9E%E6%B5%B7%E5%BB%A2%E5%81%B5%E6%B8%AC-0-7659-%E4%B9%8B%E5%BE%8C-%E6%88%91%E5%85%88%E5%8E%BB%E4%BF%AE%E4%BA%86%E8%A9%95%E4%BC%B0-316600ec33c9)
+- **Qwen4-35B-A3B: 3B Active, 114 GB of Weights** — English · [Medium](https://medium.com/@lawrens.pai/qwen4-35b-a3b-3b-active-114-gb-of-weights-976443330377)
+- **Qwen4-35B-A3B 的 3B 不是 3B** — 中文 · [Medium](https://medium.com/@lawrens.pai/qwen4-35b-a3b-%E7%9A%84-3b-%E4%B8%8D%E6%98%AF-3b-1cc808a39f13)
 
 ## Research
 
