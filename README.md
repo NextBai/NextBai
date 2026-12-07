@@ -85,6 +85,8 @@ MediaPipe crops the signer and extracts landmarks; MobileNetV3-Large RGB feature
 - **34 類海廢偵測：0.7659 之後，我先去修了評估** — 中文 · [Medium](https://medium.com/@lawrens.pai/34-%E9%A1%9E%E6%B5%B7%E5%BB%A2%E5%81%B5%E6%B8%AC-0-7659-%E4%B9%8B%E5%BE%8C-%E6%88%91%E5%85%88%E5%8E%BB%E4%BF%AE%E4%BA%86%E8%A9%95%E4%BC%B0-316600ec33c9)
 - **Qwen4-35B-A3B: 3B Active, 114 GB of Weights** — English · [Medium](https://medium.com/@lawrens.pai/qwen4-35b-a3b-3b-active-114-gb-of-weights-976443330377)
 - **Qwen4-35B-A3B 的 3B 不是 3B** — 中文 · [Medium](https://medium.com/@lawrens.pai/qwen4-35b-a3b-%E7%9A%84-3b-%E4%B8%8D%E6%98%AF-3b-1cc808a39f13)
+- **Why Cloudflare Moved Its Post-Quantum Deadline Up by Two Years** — English · [Medium](https://medium.com/@lawrens.pai/why-cloudflare-moved-its-post-quantum-deadline-up-by-two-years-52d3b8fb3209)
+- **AI 找到了加密弱點，為什麼 Cloudflare 把遷移提前兩年？** — 中文 · [Medium](https://medium.com/@lawrens.pai/ai-%E6%89%BE%E5%88%B0%E4%BA%86%E5%8A%A0%E5%AF%86%E5%BC%B1%E9%BB%9E-%E7%82%BA%E4%BB%80%E9%BA%BC-cloudflare-%E6%8A%8A%E9%81%B7%E7%A7%BB%E6%8F%90%E5%89%8D%E5%85%A9%E5%B9%B4-5dbaf5f1ea11)
 
 ## Research
 
