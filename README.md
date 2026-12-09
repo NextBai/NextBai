@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/profile-banner.svg" alt="Abstract computer-vision banner: detection frames, a grid, and teal and ochre signal lines" width="100%">
+
 # Lawrence Bai
 
 **Computer vision and multimodal systems.**
@@ -7,11 +9,26 @@ Marine debris · PCB inspection · chest X-ray · sign language.
 
 CS master's student at National Taiwan Ocean University. I build systems whose numbers can be rerun.
 
+<img src="https://img.shields.io/badge/6-public_systems-2BD4C4?style=flat-square&amp;labelColor=0B1220" alt="6 public systems">
+<img src="https://img.shields.io/badge/5-live_demos-E0A458?style=flat-square&amp;labelColor=0B1220" alt="5 live demos">
+<img src="https://img.shields.io/badge/5-public_models-2BD4C4?style=flat-square&amp;labelColor=0B1220" alt="5 public models">
+<img src="https://img.shields.io/badge/7-papers-8A8F98?style=flat-square&amp;labelColor=0B1220" alt="7 papers">
+
 [Portfolio](https://nextbai.github.io/en/) · [Live demos](#live-demos) · [Writing](#writing) · [LinkedIn](https://www.linkedin.com/in/xiaobai1221/) · [Hugging Face](https://huggingface.co/LawrenceBai)
 
-`6 public systems` · `5 live demos` · `5 public models` · `7 papers`
-
 </div>
+
+---
+
+## Now
+
+**Focus.** Evaluation-first computer vision for marine debris, PCB inspection, chest X-ray, and sign language.
+
+**Shipping.** Six public systems, five live demos, and five public models.
+
+**Open to.** Computer-vision and ML engineering roles in Taiwan.
+
+<sub>Last updated 2026-12-09.</sub>
 
 ---
 
@@ -81,12 +98,12 @@ MediaPipe crops the signer and extracts landmarks; MobileNetV3-Large RGB feature
 
 ## Writing
 
-- **Marine Debris Detection: Three Detectors, One 0.7659** — English · [Medium](https://medium.com/@lawrens.pai/marine-debris-detection-three-detectors-one-0-7659-16fbc67ed6ad)
-- **34 類海廢偵測：0.7659 之後，我先去修了評估** — 中文 · [Medium](https://medium.com/@lawrens.pai/34-%E9%A1%9E%E6%B5%B7%E5%BB%A2%E5%81%B5%E6%B8%AC-0-7659-%E4%B9%8B%E5%BE%8C-%E6%88%91%E5%85%88%E5%8E%BB%E4%BF%AE%E4%BA%86%E8%A9%95%E4%BC%B0-316600ec33c9)
-- **Qwen4-35B-A3B: 3B Active, 114 GB of Weights** — English · [Medium](https://medium.com/@lawrens.pai/qwen4-35b-a3b-3b-active-114-gb-of-weights-976443330377)
-- **Qwen4-35B-A3B 的 3B 不是 3B** — 中文 · [Medium](https://medium.com/@lawrens.pai/qwen4-35b-a3b-%E7%9A%84-3b-%E4%B8%8D%E6%98%AF-3b-1cc808a39f13)
-- **Why Cloudflare Moved Its Post-Quantum Deadline Up by Two Years** — English · [Medium](https://medium.com/@lawrens.pai/why-cloudflare-moved-its-post-quantum-deadline-up-by-two-years-52d3b8fb3209)
-- **AI 找到了加密弱點，為什麼 Cloudflare 把遷移提前兩年？** — 中文 · [Medium](https://medium.com/@lawrens.pai/ai-%E6%89%BE%E5%88%B0%E4%BA%86%E5%8A%A0%E5%AF%86%E5%BC%B1%E9%BB%9E-%E7%82%BA%E4%BB%80%E9%BA%BC-cloudflare-%E6%8A%8A%E9%81%B7%E7%A7%BB%E6%8F%90%E5%89%8D%E5%85%A9%E5%B9%B4-5dbaf5f1ea11)
+- **2026-12-07** — **Why Cloudflare Moved Its Post-Quantum Deadline Up by Two Years** — English · [Medium](https://medium.com/@lawrens.pai/why-cloudflare-moved-its-post-quantum-deadline-up-by-two-years-52d3b8fb3209)
+- **2026-12-07** — **AI 找到了加密弱點，為什麼 Cloudflare 把遷移提前兩年？** — 中文 · [Medium](https://medium.com/@lawrens.pai/ai-%E6%89%BE%E5%88%B0%E4%BA%86%E5%8A%A0%E5%AF%86%E5%BC%B1%E9%BB%9E-%E7%82%BA%E4%BB%80%E9%BA%BC-cloudflare-%E6%8A%8A%E9%81%B7%E7%A7%BB%E6%8F%90%E5%89%8D%E5%85%A9%E5%B9%B4-5dbaf5f1ea11)
+- **2026-12-05** — **Qwen4-35B-A3B: 3B Active, 114 GB of Weights** — English · [Medium](https://medium.com/@lawrens.pai/qwen4-35b-a3b-3b-active-114-gb-of-weights-976443330377)
+- **2026-12-05** — **Qwen4-35B-A3B 的 3B 不是 3B** — 中文 · [Medium](https://medium.com/@lawrens.pai/qwen4-35b-a3b-%E7%9A%84-3b-%E4%B8%8D%E6%98%AF-3b-1cc808a39f13)
+- **2026-12-03** — **Marine Debris Detection: Three Detectors, One 0.7659** — English · [Medium](https://medium.com/@lawrens.pai/marine-debris-detection-three-detectors-one-0-7659-16fbc67ed6ad)
+- **2026-12-03** — **34 類海廢偵測：0.7659 之後，我先去修了評估** — 中文 · [Medium](https://medium.com/@lawrens.pai/34-%E9%A1%9E%E6%B5%B7%E5%BB%A2%E5%81%B5%E6%B8%AC-0-7659-%E4%B9%8B%E5%BE%8C-%E6%88%91%E5%85%88%E5%8E%BB%E4%BF%AE%E4%BA%86%E8%A9%95%E4%BC%B0-316600ec33c9)
 
 ## Research
 
