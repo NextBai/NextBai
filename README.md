@@ -9,10 +9,10 @@ Marine debris · PCB inspection · chest X-ray · sign language.
 
 CS master's student at National Taiwan Ocean University. I build systems whose numbers can be rerun.
 
-<img src="https://img.shields.io/badge/6-public_systems-2BD4C4?style=flat-square&amp;labelColor=0B1220&amp;v=2" alt="6 public systems">
-<img src="https://img.shields.io/badge/5-live_demos-E0A458?style=flat-square&amp;labelColor=0B1220&amp;v=2" alt="5 live demos">
-<img src="https://img.shields.io/badge/5-public_models-2BD4C4?style=flat-square&amp;labelColor=0B1220&amp;v=2" alt="5 public models">
-<img src="https://img.shields.io/badge/7-papers-8A8F98?style=flat-square&amp;labelColor=0B1220&amp;v=2" alt="7 papers">
+<img src="assets/badge-public-systems.svg" alt="6 public systems" height="20">
+<img src="assets/badge-live-demos.svg" alt="5 live demos" height="20">
+<img src="assets/badge-public-models.svg" alt="5 public models" height="20">
+<img src="assets/badge-papers.svg" alt="7 papers" height="20">
 
 [Portfolio](https://nextbai.github.io/en/) · [Live demos](#live-demos) · [Writing](#writing) · [LinkedIn](https://www.linkedin.com/in/xiaobai1221/) · [Hugging Face](https://huggingface.co/LawrenceBai)
 
