@@ -4,7 +4,7 @@
 
 <p><sub>
 <a href="https://nextbai.github.io/en/">Portfolio</a> ·
-<a href="https://nextbai.github.io/en/writing/">Writing (6)</a> ·
+<a href="https://nextbai.github.io/en/writing/">Writing (7)</a> ·
 <a href="https://nextbai.github.io/en/publications/">Publications (7)</a> ·
 <a href="https://huggingface.co/LawrenceBai">Hugging Face</a> ·
 <a href="https://www.linkedin.com/in/xiaobai1221/">LinkedIn</a> ·
@@ -76,6 +76,10 @@
 <table width="100%" cellspacing="0" cellpadding="0">
 <tr>
   <td width="33%" valign="top">
+    <a href="https://medium.com/p/00ff618f46c0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/writing/deepseek-v41-flash-1214-dark.webp"><source media="(prefers-color-scheme: light)" srcset="assets/writing/deepseek-v41-flash-1214.webp"><img src="assets/writing/deepseek-v41-flash-1214.webp" alt="Warm paper card with the large type 475 GB Flash, a vermilion seal on the right, and the caption DeepSeek-V4.1-Flash-1214 · 48 shards · MIT" width="260"></picture></a>
+    <p><sub>2026-12-14</sub> <code>475.3 GB</code><br><strong><a href="https://medium.com/p/00ff618f46c0">DeepSeek-V4.1-Flash-1214: A 475 GB Model Called Flash</a></strong><br><sub><a href="https://medium.com/p/00ff618f46c0">EN</a>&nbsp;·&nbsp;<a href="https://medium.com/p/d32226a38401">中文</a></sub></p>
+  </td>
+  <td width="33%" valign="top">
     <a href="https://medium.com/p/3c0a451009be"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/writing/gpt63-astra-six-scores-dark.webp"><source media="(prefers-color-scheme: light)" srcset="assets/writing/gpt63-astra-six-scores.webp"><img src="assets/writing/gpt63-astra-six-scores.webp" alt="Warm paper card with the large type question 64, but which 64? and a vermilion seal on the right" width="260"></picture></a>
     <p><sub>2026-12-13</sub> <code>43 → 64</code><br><strong><a href="https://medium.com/p/3c0a451009be">Which 64? The GPT-6.3 Astra Score Nobody Shows You</a></strong><br><sub><a href="https://medium.com/p/3c0a451009be">EN</a>&nbsp;·&nbsp;<a href="https://medium.com/p/02b9b23f8e48">中文</a></sub></p>
   </td>
@@ -83,16 +87,13 @@
     <a href="https://medium.com/@lawrens.pai/your-model-didnt-forget-it-learned-not-to-say-it-00cde6f3a6e4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/writing/erasure-index-model-unlearning-dark.webp"><source media="(prefers-color-scheme: light)" srcset="assets/writing/erasure-index-model-unlearning.webp"><img src="assets/writing/erasure-index-model-unlearning.webp" alt="Editorial illustration of layered architectural blueprint sheets with faint underlying ink lines beneath a crimson seal veil" width="260"></picture></a>
     <p><sub>2026-12-10</sub> <code>0/24</code><br><strong><a href="https://medium.com/@lawrens.pai/your-model-didnt-forget-it-learned-not-to-say-it-00cde6f3a6e4">Your Model Didn't Forget. It Learned Not to Say It.</a></strong><br><sub><a href="https://medium.com/@lawrens.pai/your-model-didnt-forget-it-learned-not-to-say-it-00cde6f3a6e4">EN</a>&nbsp;·&nbsp;<a href="https://medium.com/@lawrens.pai/%E6%A8%A1%E5%9E%8B%E6%B2%92%E6%9C%89%E5%BF%98%E8%A8%98-%E5%8F%AA%E6%98%AF%E5%AD%B8%E6%9C%83%E4%B8%8D%E6%8F%90-b1c814d0f1e3">中文</a></sub></p>
   </td>
-  <td width="33%" valign="top">
-    <a href="https://medium.com/@lawrens.pai/cohere-transcribe-2-vs-whisperx-same-taiwanese-audio-one-less-tool-7067d5578c2f"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/writing/cohere-transcribe-2-vs-whisperx-dark.webp"><source media="(prefers-color-scheme: light)" srcset="assets/writing/cohere-transcribe-2-vs-whisperx.webp"><img src="assets/writing/cohere-transcribe-2-vs-whisperx.webp" alt="Editorial illustration of acoustic waveforms passing through a minimal geometric prism into structured horizontal rule lines" width="260"></picture></a>
-    <p><sub>2026-12-09</sub> <code>0.06–0.08</code><br><strong><a href="https://medium.com/@lawrens.pai/cohere-transcribe-2-vs-whisperx-same-taiwanese-audio-one-less-tool-7067d5578c2f">Cohere Transcribe 2 vs WhisperX: Same Taiwanese Audio, One Less Tool?</a></strong><br><sub><a href="https://medium.com/@lawrens.pai/cohere-transcribe-2-vs-whisperx-same-taiwanese-audio-one-less-tool-7067d5578c2f">EN</a>&nbsp;·&nbsp;<a href="https://medium.com/@lawrens.pai/cohere-transcribe-2-vs-whisperx-%E5%90%8C%E4%B8%80%E6%AE%B5%E5%8F%B0%E7%81%A3%E8%85%94%E9%9F%B3%E6%AA%94-%E8%AA%B0%E8%83%BD%E5%B0%91%E6%8E%A5%E4%B8%80%E5%80%8B%E5%B7%A5%E5%85%B7-3cc9e473a190">中文</a></sub></p>
-  </td>
 </tr>
 </table>
 
 <details>
-<summary>All 6 bilingual essays (12 articles on Medium)</summary>
+<summary>All 7 bilingual essays (14 articles on Medium)</summary>
 
+- **2026-12-14** — **DeepSeek-V4.1-Flash-1214: A 475 GB Model Called Flash** · [English](https://medium.com/p/00ff618f46c0) · [中文 (DeepSeek V4.1-Flash-1214：475 GB 的 Flash)](https://medium.com/p/d32226a38401)
 - **2026-12-13** — **Which 64? The GPT-6.3 Astra Score Nobody Shows You** · [English](https://medium.com/p/3c0a451009be) · [中文 (GPT-6.3 Astra：哪一個 64 分？)](https://medium.com/p/02b9b23f8e48)
 - **2026-12-10** — **Your Model Didn't Forget. It Learned Not to Say It.** · [English](https://medium.com/@lawrens.pai/your-model-didnt-forget-it-learned-not-to-say-it-00cde6f3a6e4) · [中文 (模型沒有忘記，只是學會不提)](https://medium.com/@lawrens.pai/%E6%A8%A1%E5%9E%8B%E6%B2%92%E6%9C%89%E5%BF%98%E8%A8%98-%E5%8F%AA%E6%98%AF%E5%AD%B8%E6%9C%83%E4%B8%8D%E6%8F%90-b1c814d0f1e3)
 - **2026-12-09** — **Cohere Transcribe 2 vs WhisperX: Same Taiwanese Audio, One Less Tool?** · [English](https://medium.com/@lawrens.pai/cohere-transcribe-2-vs-whisperx-same-taiwanese-audio-one-less-tool-7067d5578c2f) · [中文 (Cohere Transcribe 2 vs WhisperX：同一段台灣腔音檔，誰能少接一個工具？)](https://medium.com/@lawrens.pai/cohere-transcribe-2-vs-whisperx-%E5%90%8C%E4%B8%80%E6%AE%B5%E5%8F%B0%E7%81%A3%E8%85%94%E9%9F%B3%E6%AA%94-%E8%AA%B0%E8%83%BD%E5%B0%91%E6%8E%A5%E4%B8%80%E5%80%8B%E5%B7%A5%E5%85%B7-3cc9e473a190)
@@ -119,4 +120,4 @@ Browse by topic: [English writing archive](https://nextbai.github.io/en/writing/
 </tr>
 </table>
 
-<p align="center"><sub>Academic papers use legal name Tung-Chu Bai (白東衢). Everything else uses Lawrence Bai. · Synced with <a href="https://nextbai.github.io/en/">nextbai.github.io</a> (2026-12-13)</sub></p>
+<p align="center"><sub>Academic papers use legal name Tung-Chu Bai (白東衢). Everything else uses Lawrence Bai. · Synced with <a href="https://nextbai.github.io/en/">nextbai.github.io</a> (2026-12-14)</sub></p>
