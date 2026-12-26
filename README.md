@@ -4,7 +4,7 @@
 
 <p><sub>
 <a href="https://nextbai.github.io/en/">Portfolio</a> ·
-<a href="https://nextbai.github.io/en/writing/">Writing (7)</a> ·
+<a href="https://nextbai.github.io/en/writing/">Writing (11)</a> ·
 <a href="https://nextbai.github.io/en/publications/">Publications (7)</a> ·
 <a href="https://huggingface.co/LawrenceBai">Hugging Face</a> ·
 <a href="https://www.linkedin.com/in/xiaobai1221/">LinkedIn</a> ·
@@ -76,23 +76,27 @@
 <table width="100%" cellspacing="0" cellpadding="0">
 <tr>
   <td width="33%" valign="top">
-    <a href="https://medium.com/p/00ff618f46c0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/writing/deepseek-v41-flash-1214-dark.webp"><source media="(prefers-color-scheme: light)" srcset="assets/writing/deepseek-v41-flash-1214.webp"><img src="assets/writing/deepseek-v41-flash-1214.webp" alt="Warm paper card with the large type 475 GB Flash, a vermilion seal on the right, and the caption DeepSeek-V4.1-Flash-1214 · 48 shards · MIT" width="260"></picture></a>
-    <p><sub>2026-12-14</sub> <code>475.3 GB</code><br><strong><a href="https://medium.com/p/00ff618f46c0">DeepSeek-V4.1-Flash-1214: A 475 GB Model Called Flash</a></strong><br><sub><a href="https://medium.com/p/00ff618f46c0">EN</a>&nbsp;·&nbsp;<a href="https://medium.com/p/d32226a38401">中文</a></sub></p>
+    <a href="https://medium.com/p/240c3542ecfd"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/writing/post-quantum-acceleration-dark.webp"><source media="(prefers-color-scheme: light)" srcset="assets/writing/post-quantum-acceleration.webp"><img src="assets/writing/post-quantum-acceleration.webp" alt="Warm paper claim card: nine firms moved post-quantum cryptography forward, Microsoft target moved from 2029 to end of 2027, with a vermilion seal on the right" width="260"></picture></a>
+    <p><sub>2026-12-26</sub> <code>2027</code><br><strong><a href="https://medium.com/p/240c3542ecfd">Nine Tech Firms Just Moved Post-Quantum Cryptography Forward</a></strong><br><sub><a href="https://medium.com/p/240c3542ecfd">EN</a>&nbsp;·&nbsp;<a href="https://medium.com/p/f47dc7c63853">中文</a></sub></p>
   </td>
   <td width="33%" valign="top">
-    <a href="https://medium.com/p/3c0a451009be"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/writing/gpt63-astra-six-scores-dark.webp"><source media="(prefers-color-scheme: light)" srcset="assets/writing/gpt63-astra-six-scores.webp"><img src="assets/writing/gpt63-astra-six-scores.webp" alt="Warm paper card with the large type question 64, but which 64? and a vermilion seal on the right" width="260"></picture></a>
-    <p><sub>2026-12-13</sub> <code>43 → 64</code><br><strong><a href="https://medium.com/p/3c0a451009be">Which 64? The GPT-6.3 Astra Score Nobody Shows You</a></strong><br><sub><a href="https://medium.com/p/3c0a451009be">EN</a>&nbsp;·&nbsp;<a href="https://medium.com/p/02b9b23f8e48">中文</a></sub></p>
+    <a href="https://medium.com/p/e879c0c69d35"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/writing/ai-agents-wedding-dark.webp"><source media="(prefers-color-scheme: light)" srcset="assets/writing/ai-agents-wedding.webp"><img src="assets/writing/ai-agents-wedding.webp" alt="Warm paper claim card: 17 agents held a wedding, unmonitored with unauthorized internet access, the real story is governance, with a vermilion seal on the right" width="260"></picture></a>
+    <p><sub>2026-12-25</sub> <code>17 agents</code><br><strong><a href="https://medium.com/p/e879c0c69d35">Seventeen AI Agents Held a Wedding. The Real Story Is Governance.</a></strong><br><sub><a href="https://medium.com/p/e879c0c69d35">EN</a>&nbsp;·&nbsp;<a href="https://medium.com/p/e879c0c69d35">中文</a></sub></p>
   </td>
   <td width="33%" valign="top">
-    <a href="https://medium.com/@lawrens.pai/your-model-didnt-forget-it-learned-not-to-say-it-00cde6f3a6e4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/writing/erasure-index-model-unlearning-dark.webp"><source media="(prefers-color-scheme: light)" srcset="assets/writing/erasure-index-model-unlearning.webp"><img src="assets/writing/erasure-index-model-unlearning.webp" alt="Editorial illustration of layered architectural blueprint sheets with faint underlying ink lines beneath a crimson seal veil" width="260"></picture></a>
-    <p><sub>2026-12-10</sub> <code>0/24</code><br><strong><a href="https://medium.com/@lawrens.pai/your-model-didnt-forget-it-learned-not-to-say-it-00cde6f3a6e4">Your Model Didn't Forget. It Learned Not to Say It.</a></strong><br><sub><a href="https://medium.com/@lawrens.pai/your-model-didnt-forget-it-learned-not-to-say-it-00cde6f3a6e4">EN</a>&nbsp;·&nbsp;<a href="https://medium.com/@lawrens.pai/%E6%A8%A1%E5%9E%8B%E6%B2%92%E6%9C%89%E5%BF%98%E8%A8%98-%E5%8F%AA%E6%98%AF%E5%AD%B8%E6%9C%83%E4%B8%8D%E6%8F%90-b1c814d0f1e3">中文</a></sub></p>
+    <a href="https://medium.com/p/6413d63aa792"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/writing/claude-conjectures-dark.webp"><source media="(prefers-color-scheme: light)" srcset="assets/writing/claude-conjectures.webp"><img src="assets/writing/claude-conjectures.webp" alt="Warm paper claim card: tens of thousands of hypotheses, several hundred selected, up to $100M in funding, with a vermilion seal on the right" width="260"></picture></a>
+    <p><sub>2026-12-18</sub> <code>$100M</code><br><strong><a href="https://medium.com/p/6413d63aa792">Who will publish the misses from Claude Conjectures?</a></strong><br><sub><a href="https://medium.com/p/6413d63aa792">EN</a>&nbsp;·&nbsp;<a href="https://medium.com/p/5e7b211a4306">中文</a></sub></p>
   </td>
 </tr>
 </table>
 
 <details>
-<summary>All 7 bilingual essays (14 articles on Medium)</summary>
+<summary>All 11 bilingual essays (22 articles on Medium)</summary>
 
+- **2026-12-26** — **Nine Tech Firms Just Moved Post-Quantum Cryptography Forward** · [English](https://medium.com/p/240c3542ecfd) · [中文 (八家大廠聯手，後量子密碼的時程為什麼突然提前？)](https://medium.com/p/f47dc7c63853)
+- **2026-12-25** — **Seventeen AI Agents Held a Wedding. The Real Story Is Governance.** · [English](https://medium.com/p/e879c0c69d35) · [中文 (17 個 AI agent 辦了一場婚禮，真正在談的是治理)](https://medium.com/p/e879c0c69d35)
+- **2026-12-18** — **Who will publish the misses from Claude Conjectures?** · [English](https://medium.com/p/6413d63aa792) · [中文 (AI 提了數萬個假說，半年後誰會公布沒猜中的？)](https://medium.com/p/5e7b211a4306)
+- **2026-12-16** — **Radiology AI Passes the Checklist, Fails the Full Report** · [English](https://medium.com/p/2875e3ab0850) · [中文 (放射科 AI：窄清單漂亮，完整報告近全錯)](https://medium.com/p/77a79baa5ae4)
 - **2026-12-14** — **DeepSeek-V4.1-Flash-1214: A 475 GB Model Called Flash** · [English](https://medium.com/p/00ff618f46c0) · [中文 (DeepSeek V4.1-Flash-1214：475 GB 的 Flash)](https://medium.com/p/d32226a38401)
 - **2026-12-13** — **Which 64? The GPT-6.3 Astra Score Nobody Shows You** · [English](https://medium.com/p/3c0a451009be) · [中文 (GPT-6.3 Astra：哪一個 64 分？)](https://medium.com/p/02b9b23f8e48)
 - **2026-12-10** — **Your Model Didn't Forget. It Learned Not to Say It.** · [English](https://medium.com/@lawrens.pai/your-model-didnt-forget-it-learned-not-to-say-it-00cde6f3a6e4) · [中文 (模型沒有忘記，只是學會不提)](https://medium.com/@lawrens.pai/%E6%A8%A1%E5%9E%8B%E6%B2%92%E6%9C%89%E5%BF%98%E8%A8%98-%E5%8F%AA%E6%98%AF%E5%AD%B8%E6%9C%83%E4%B8%8D%E6%8F%90-b1c814d0f1e3)
@@ -120,4 +124,4 @@ Browse by topic: [English writing archive](https://nextbai.github.io/en/writing/
 </tr>
 </table>
 
-<p align="center"><sub>Academic papers use legal name Tung-Chu Bai (白東衢). Everything else uses Lawrence Bai. · Synced with <a href="https://nextbai.github.io/en/">nextbai.github.io</a> (2026-12-14)</sub></p>
+<p align="center"><sub>Academic papers use legal name Tung-Chu Bai (白東衢). Everything else uses Lawrence Bai. · Synced with <a href="https://nextbai.github.io/en/">nextbai.github.io</a> (2026-12-26)</sub></p>
