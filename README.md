@@ -44,14 +44,14 @@ These are research prototypes only. They are not medical devices.
 I write in [English](https://nextbai.github.io/en/writing/) and [繁體中文](https://nextbai.github.io/zh/writing/) about what model evaluations can tell us and what they leave out.
 
 - [Your Model Didn't Forget. It Learned Not to Say It.](https://medium.com/@lawrens.pai/your-model-didnt-forget-it-learned-not-to-say-it-00cde6f3a6e4) · [中文](https://medium.com/@lawrens.pai/%E6%A8%A1%E5%9E%8B%E6%B2%92%E6%9C%89%E5%BF%98%E8%A8%98-%E5%8F%AA%E6%98%AF%E5%AD%B8%E6%9C%83%E4%B8%8D%E6%8F%90-b1c814d0f1e3)
-- [Seventeen AI Agents Held a Wedding. The Real Story Is Governance.](https://medium.com/p/e879c0c69d35)
+- [Seventeen AI Agents Held a Wedding. The Real Story Is Governance.](https://medium.com/p/e879c0c69d35) · [中文](https://medium.com/p/3058011c308d)
 - [Radiology AI Passes the Checklist, Fails the Full Report](https://medium.com/p/2875e3ab0850) · [中文](https://medium.com/p/77a79baa5ae4)
 
 <details>
 <summary>Browse the essay archive · English and 繁體中文</summary>
 
 - **2026-12-26** — **Nine Tech Firms Just Moved Post-Quantum Cryptography Forward** · [English](https://medium.com/p/240c3542ecfd) · [中文 (八家大廠聯手，後量子密碼的時程為什麼突然提前？)](https://medium.com/p/f47dc7c63853)
-- **2026-12-25** — **Seventeen AI Agents Held a Wedding. The Real Story Is Governance.** · [English](https://medium.com/p/e879c0c69d35) · [中文 (17 個 AI agent 辦了一場婚禮，真正在談的是治理)](https://medium.com/p/e879c0c69d35)
+- **2026-12-25** — **Seventeen AI Agents Held a Wedding. The Real Story Is Governance.** · [English](https://medium.com/p/e879c0c69d35) · [中文 (17 個 AI agent 辦了一場婚禮，真正在談的是治理)](https://medium.com/p/3058011c308d)
 - **2026-12-18** — **Who will publish the misses from Claude Conjectures?** · [English](https://medium.com/p/6413d63aa792) · [中文 (AI 提了數萬個假說，半年後誰會公布沒猜中的？)](https://medium.com/p/5e7b211a4306)
 - **2026-12-16** — **Radiology AI Passes the Checklist, Fails the Full Report** · [English](https://medium.com/p/2875e3ab0850) · [中文 (放射科 AI：窄清單漂亮，完整報告近全錯)](https://medium.com/p/77a79baa5ae4)
 - **2026-12-14** — **DeepSeek-V4.1-Flash-1214: A 475 GB Model Called Flash** · [English](https://medium.com/p/00ff618f46c0) · [中文 (DeepSeek V4.1-Flash-1214：475 GB 的 Flash)](https://medium.com/p/d32226a38401)
