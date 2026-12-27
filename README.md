@@ -16,7 +16,7 @@ My current research asks how to keep both answers traceable to their sources. I 
 
 Three detectors, 34 classes of marine debris. My part of the team project covered training, merging predictions and checking the evaluator. On MDImageNet, the ensemble scored **0.7659** validation macro mAP@0.5 and **0.7416** on the competition test set.
 
-[Results](https://huggingface.co/spaces/LawrenceBai/seatrash-results) · [Model](https://huggingface.co/LawrenceBai/seatrash) · [How I checked the score](https://medium.com/@lawrens.pai/marine-debris-detection-three-detectors-one-0-7659-16fbc67ed6ad)
+[Results](https://huggingface.co/spaces/LawrenceBai/seatrash-results) · [Model](https://huggingface.co/LawrenceBai/seatrash) · [Code DOI](https://doi.org/10.5281/zenodo.25675392) · [How I checked the score](https://medium.com/@lawrens.pai/marine-debris-detection-three-detectors-one-0-7659-16fbc67ed6ad)
 
 ### [BoardEye](https://github.com/NextBai/boardeye) · Circuit board inspection
 
