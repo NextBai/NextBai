@@ -22,7 +22,7 @@ Three detectors, 34 classes of marine debris. My part of the team project covere
 
 Try the nine-class defect detector with a board image. ONNX Runtime Web runs the model in your browser, so the image stays on your device. The RF-DETR-L model scored **0.5397 mAP@0.5:0.95**.
 
-[Demo](https://huggingface.co/spaces/LawrenceBai/boardeye-demo) · [Results](https://huggingface.co/spaces/LawrenceBai/boardeye-results) · [Model](https://huggingface.co/LawrenceBai/boardeye)
+[Demo](https://huggingface.co/spaces/LawrenceBai/boardeye-demo) · [Results](https://huggingface.co/spaces/LawrenceBai/boardeye-results) · [Model](https://huggingface.co/LawrenceBai/boardeye) · [Code DOI](https://doi.org/10.5281/zenodo.25675514)
 
 ### [SignTalk](https://github.com/NextBai/signtalk) · Sign recognition
 
