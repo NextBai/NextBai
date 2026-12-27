@@ -24,13 +24,13 @@
     <p><sub>01</sub> &nbsp;<strong><a href="https://github.com/NextBai/seatrash">SeaTrash</a></strong> &nbsp;<sub>Marine Debris</sub></p>
     <p><code>0.7659</code> &nbsp;<sub>Val macro mAP@0.5 · 3-source WBF · Test 0.7416</sub></p>
     <p>Three detectors (D-FINE-X, ECDet-X, RF-DETR-L) WBF-fused 2:2:1 on MDImageNet debris.</p>
-    <p><sub><a href="https://huggingface.co/spaces/LawrenceBai/seatrash-results">Results</a> · <a href="https://huggingface.co/LawrenceBai/seatrash">Model</a> · <a href="https://github.com/NextBai/seatrash">Code</a></sub></p>
+    <p><sub><a href="https://huggingface.co/spaces/LawrenceBai/seatrash-results">Results</a> · <a href="https://huggingface.co/LawrenceBai/seatrash">Model</a> · <a href="https://github.com/NextBai/seatrash">SeaTrash code</a></sub></p>
   </td>
   <td width="50%" valign="top">
     <p><sub>02</sub> &nbsp;<strong><a href="https://github.com/NextBai/boardeye">BoardEye</a></strong> &nbsp;<sub>PCB Inspection</sub></p>
     <p><code>0.5397</code> &nbsp;<sub>mAP@0.5:0.95 · mAP@0.5 0.8677 · Browser ONNX</sub></p>
     <p>RF-DETR-L defect detector compiled to ONNX Runtime Web (WebGPU/WASM) with zero server upload.</p>
-    <p><sub><a href="https://huggingface.co/spaces/LawrenceBai/boardeye-demo">Demo</a> · <a href="https://huggingface.co/spaces/LawrenceBai/boardeye-results">Results</a> · <a href="https://huggingface.co/LawrenceBai/boardeye">Model</a> · <a href="https://github.com/NextBai/boardeye">Code</a></sub></p>
+    <p><sub><a href="https://huggingface.co/spaces/LawrenceBai/boardeye-demo">Demo</a> · <a href="https://huggingface.co/spaces/LawrenceBai/boardeye-results">Results</a> · <a href="https://huggingface.co/LawrenceBai/boardeye">Model</a> · <a href="https://github.com/NextBai/boardeye">BoardEye code</a></sub></p>
   </td>
 </tr>
 </table>
@@ -41,13 +41,13 @@
     <p><sub>03</sub> &nbsp;<strong><a href="https://github.com/NextBai/chesteye">ChestEye</a></strong> &nbsp;<sub>Chest X-Ray · Research only</sub></p>
     <p><code>0.274</code> &nbsp;<sub>Private mAP@0.4 · 7-way YOLO26l WBF · +23% gain</sub></p>
     <p>RAD-DINO abnormality gate plus seven YOLO26l detectors fused by WBF on VinBigData chest films.</p>
-    <p><sub><a href="https://huggingface.co/spaces/LawrenceBai/chesteye-results">Results</a> · <a href="https://huggingface.co/LawrenceBai/chesteye">Model</a> · <a href="https://github.com/NextBai/chesteye">Code</a></sub></p>
+    <p><sub><a href="https://huggingface.co/spaces/LawrenceBai/chesteye-results">Results</a> · <a href="https://huggingface.co/LawrenceBai/chesteye">Model</a> · <a href="https://github.com/NextBai/chesteye">ChestEye code</a></sub></p>
   </td>
   <td width="50%" valign="top">
     <p><sub>04</sub> &nbsp;<strong><a href="https://github.com/NextBai/chesttag">ChestTag</a></strong> &nbsp;<sub>Chest X-Ray · Research only</sub></p>
     <p><code>0.8462</code> &nbsp;<sub>Official Test Macro AUROC · n = 25,596 · Rad-DINO LoRA</sub></p>
     <p>Frozen RAD-DINO with rank-16 LoRA adapters (3.08% trainable) across 14 NIH ChestX-ray14 labels.</p>
-    <p><sub><a href="https://huggingface.co/LawrenceBai/chesttag">Model</a> · <a href="https://github.com/NextBai/chesttag">Code</a></sub></p>
+    <p><sub><a href="https://huggingface.co/LawrenceBai/chesttag">Model</a> · <a href="https://github.com/NextBai/chesttag">ChestTag code</a></sub></p>
   </td>
 </tr>
 </table>
@@ -58,13 +58,13 @@
     <p><sub>05</sub> &nbsp;<strong><a href="https://github.com/NextBai/chestnote">ChestNote</a></strong> &nbsp;<sub>Chest X-Ray · Research only</sub></p>
     <p><code>78.0%</code> &nbsp;<sub>500-Image Structural Score · Gate-Only 76.2% · 132 tests</sub></p>
     <p>A 769-parameter gate filters normal films before passing abnormal studies to MedGemma reports.</p>
-    <p><sub><a href="https://huggingface.co/LawrenceBai/chestnote-gate">Gate weights</a> · <a href="https://github.com/NextBai/chestnote">Code</a></sub></p>
+    <p><sub><a href="https://huggingface.co/LawrenceBai/chestnote-gate">Gate weights</a> · <a href="https://github.com/NextBai/chestnote">ChestNote code</a></sub></p>
   </td>
   <td width="50%" valign="top">
     <p><sub>06</sub> &nbsp;<strong><a href="https://github.com/NextBai/signtalk">SignTalk</a></strong> &nbsp;<sub>Sign Language</sub></p>
     <p><code>15-Class</code> &nbsp;<sub>Live Sign Recognition Demo · MediaPipe + BiGRU</sub></p>
     <p>MediaPipe crop + MobileNetV3-Large RGB + landmark BiGRU returning top-5 words per window.</p>
-    <p><sub><a href="https://huggingface.co/spaces/LawrenceBai/signtalk">Demo</a> · <a href="https://github.com/NextBai/signtalk">Code</a></sub></p>
+    <p><sub><a href="https://huggingface.co/spaces/LawrenceBai/signtalk">Demo</a> · <a href="https://github.com/NextBai/signtalk">SignTalk code</a></sub></p>
   </td>
 </tr>
 </table>
