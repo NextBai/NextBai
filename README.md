@@ -1,97 +1,54 @@
-<div align="center">
+<a href="https://nextbai.github.io/en/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-hero-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/profile-hero-light.svg"><img src="assets/profile-hero-light.svg" alt="Lawrence Bai — Computer vision and agent memory" width="100%"></picture></a>
 
-<a href="https://nextbai.github.io/en/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-hero-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/profile-hero-light.svg"><img src="assets/profile-hero-light.svg" alt="Lawrence Bai — Computer vision and multimodal systems, numbers that survive a rerun" width="100%"></picture></a>
+[Portfolio](https://nextbai.github.io/en/) · [中文作品集](https://nextbai.github.io/zh/) · [Publications](https://nextbai.github.io/en/publications/) · [Hugging Face](https://huggingface.co/LawrenceBai) · [LinkedIn](https://www.linkedin.com/in/xiaobai1221/)
 
-<p><sub>
-<a href="https://nextbai.github.io/en/">Portfolio</a> · <a href="https://nextbai.github.io/zh/">中文作品集</a> ·
-<a href="https://nextbai.github.io/en/writing/">Writing (11)</a> ·
-<a href="https://nextbai.github.io/en/publications/">Publications (7)</a> ·
-<a href="https://huggingface.co/LawrenceBai">Hugging Face</a> ·
-<a href="https://www.linkedin.com/in/xiaobai1221/">LinkedIn</a> ·
-<a href="https://medium.com/@lawrens.pai">Medium</a> ·
-<a href="https://x.com/Mrwhite1221">X</a>
-</sub></p>
+I'm **Lawrence Bai (白東衢)**, a computer science master's student at National Taiwan Ocean University. I build vision systems and study how AI agents use evidence over time.
 
-</div>
+### What should an agent remember when the evidence changes?
 
-<h3>01 · Selected Systems</h3>
+Suppose I correct a project deadline today. Tomorrow, the agent should use the new date. If I ask why we made a decision last week, it should still be able to show me the old one.
 
-<sub>Six public systems (five live Spaces, five public models). Medical-imaging entries are research artefacts, not medical devices.</sub>
+My current research asks how to keep both answers traceable to their sources. I use the same principle in computer vision: a score is only useful if someone else can reproduce it.
 
-<table width="100%" cellspacing="0" cellpadding="0">
-<tr>
-  <td width="50%" valign="top">
-    <p><sub>01</sub> &nbsp;<strong><a href="https://github.com/NextBai/seatrash">SeaTrash</a></strong> &nbsp;<sub>Marine Debris</sub></p>
-    <p><code>0.7659</code> &nbsp;<sub>Val macro mAP@0.5 · 3-source WBF · Test 0.7416</sub></p>
-    <p>Three detectors (D-FINE-X, ECDet-X, RF-DETR-L) WBF-fused 2:2:1 on MDImageNet debris.</p>
-    <p><sub><a href="https://huggingface.co/spaces/LawrenceBai/seatrash-results">Results</a> · <a href="https://huggingface.co/LawrenceBai/seatrash">Model</a> · <a href="https://github.com/NextBai/seatrash">SeaTrash code</a></sub></p>
-  </td>
-  <td width="50%" valign="top">
-    <p><sub>02</sub> &nbsp;<strong><a href="https://github.com/NextBai/boardeye">BoardEye</a></strong> &nbsp;<sub>PCB Inspection</sub></p>
-    <p><code>0.5397</code> &nbsp;<sub>mAP@0.5:0.95 · mAP@0.5 0.8677 · Browser ONNX</sub></p>
-    <p>RF-DETR-L defect detector compiled to ONNX Runtime Web (WebGPU/WASM) with zero server upload.</p>
-    <p><sub><a href="https://huggingface.co/spaces/LawrenceBai/boardeye-demo">Demo</a> · <a href="https://huggingface.co/spaces/LawrenceBai/boardeye-results">Results</a> · <a href="https://huggingface.co/LawrenceBai/boardeye">Model</a> · <a href="https://github.com/NextBai/boardeye">BoardEye code</a></sub></p>
-  </td>
-</tr>
-</table>
+## Selected work
 
-<table width="100%" cellspacing="0" cellpadding="0">
-<tr>
-  <td width="50%" valign="top">
-    <p><sub>03</sub> &nbsp;<strong><a href="https://github.com/NextBai/chesteye">ChestEye</a></strong> &nbsp;<sub>Chest X-Ray · Research only</sub></p>
-    <p><code>0.274</code> &nbsp;<sub>Private mAP@0.4 · 7-way YOLO26l WBF · +23% gain</sub></p>
-    <p>RAD-DINO abnormality gate plus seven YOLO26l detectors fused by WBF on VinBigData chest films.</p>
-    <p><sub><a href="https://huggingface.co/spaces/LawrenceBai/chesteye-results">Results</a> · <a href="https://huggingface.co/LawrenceBai/chesteye">Model</a> · <a href="https://github.com/NextBai/chesteye">ChestEye code</a></sub></p>
-  </td>
-  <td width="50%" valign="top">
-    <p><sub>04</sub> &nbsp;<strong><a href="https://github.com/NextBai/chesttag">ChestTag</a></strong> &nbsp;<sub>Chest X-Ray · Research only</sub></p>
-    <p><code>0.8462</code> &nbsp;<sub>Official Test Macro AUROC · n = 25,596 · Rad-DINO LoRA</sub></p>
-    <p>Frozen RAD-DINO with rank-16 LoRA adapters (3.08% trainable) across 14 NIH ChestX-ray14 labels.</p>
-    <p><sub><a href="https://huggingface.co/LawrenceBai/chesttag">Model</a> · <a href="https://github.com/NextBai/chesttag">ChestTag code</a></sub></p>
-  </td>
-</tr>
-</table>
+### [SeaTrash](https://github.com/NextBai/seatrash) · Marine debris detection
 
-<table width="100%" cellspacing="0" cellpadding="0">
-<tr>
-  <td width="50%" valign="top">
-    <p><sub>05</sub> &nbsp;<strong><a href="https://github.com/NextBai/chestnote">ChestNote</a></strong> &nbsp;<sub>Chest X-Ray · Research only</sub></p>
-    <p><code>78.0%</code> &nbsp;<sub>500-Image Structural Score · Gate-Only 76.2% · 132 tests</sub></p>
-    <p>A 769-parameter gate filters normal films before passing abnormal studies to MedGemma reports.</p>
-    <p><sub><a href="https://huggingface.co/LawrenceBai/chestnote-gate">Gate weights</a> · <a href="https://github.com/NextBai/chestnote">ChestNote code</a></sub></p>
-  </td>
-  <td width="50%" valign="top">
-    <p><sub>06</sub> &nbsp;<strong><a href="https://github.com/NextBai/signtalk">SignTalk</a></strong> &nbsp;<sub>Sign Language</sub></p>
-    <p><code>15-Class</code> &nbsp;<sub>Live Sign Recognition Demo · MediaPipe + BiGRU</sub></p>
-    <p>MediaPipe crop + MobileNetV3-Large RGB + landmark BiGRU returning top-5 words per window.</p>
-    <p><sub><a href="https://huggingface.co/spaces/LawrenceBai/signtalk">Demo</a> · <a href="https://github.com/NextBai/signtalk">SignTalk code</a></sub></p>
-  </td>
-</tr>
-</table>
+Three detectors, 34 classes of marine debris. My part of the team project covered training, merging predictions and checking the evaluator. On MDImageNet, the ensemble scored **0.7659** validation macro mAP@0.5 and **0.7416** on the competition test set.
 
-<h3>02 · Writing</h3>
+[Results](https://huggingface.co/spaces/LawrenceBai/seatrash-results) · [Model](https://huggingface.co/LawrenceBai/seatrash) · [How I checked the score](https://medium.com/@lawrens.pai/marine-debris-detection-three-detectors-one-0-7659-16fbc67ed6ad)
 
-<sub>Bilingual essays on model evaluation, audio benchmarks, and systems debugging — <a href="https://nextbai.github.io/en/writing/">English archive</a> · <a href="https://nextbai.github.io/zh/writing/">中文索引</a>.</sub>
+### [BoardEye](https://github.com/NextBai/boardeye) · Circuit board inspection
 
-<table width="100%" cellspacing="0" cellpadding="0">
-<tr>
-  <td width="33%" valign="top">
-    <a href="https://medium.com/p/240c3542ecfd"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/writing/post-quantum-acceleration-dark.webp"><source media="(prefers-color-scheme: light)" srcset="assets/writing/post-quantum-acceleration.webp"><img src="assets/writing/post-quantum-acceleration.webp" alt="Warm paper claim card: nine firms moved post-quantum cryptography forward, Microsoft target moved from 2029 to end of 2027, with a vermilion seal on the right" width="260"></picture></a>
-    <p><sub>2026-12-26</sub> <code>2027</code><br><strong><a href="https://medium.com/p/240c3542ecfd">Nine Tech Firms Just Moved Post-Quantum Cryptography Forward</a></strong><br><sub><a href="https://medium.com/p/240c3542ecfd">EN</a>&nbsp;·&nbsp;<a href="https://medium.com/p/f47dc7c63853">中文</a></sub></p>
-  </td>
-  <td width="33%" valign="top">
-    <a href="https://medium.com/p/e879c0c69d35"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/writing/ai-agents-wedding-dark.webp"><source media="(prefers-color-scheme: light)" srcset="assets/writing/ai-agents-wedding.webp"><img src="assets/writing/ai-agents-wedding.webp" alt="Warm paper claim card: 17 agents held a wedding, unmonitored with unauthorized internet access, the real story is governance, with a vermilion seal on the right" width="260"></picture></a>
-    <p><sub>2026-12-25</sub> <code>17 agents</code><br><strong><a href="https://medium.com/p/e879c0c69d35">Seventeen AI Agents Held a Wedding. The Real Story Is Governance.</a></strong><br><sub><a href="https://medium.com/p/e879c0c69d35">EN</a>&nbsp;·&nbsp;<a href="https://medium.com/p/e879c0c69d35">中文</a></sub></p>
-  </td>
-  <td width="33%" valign="top">
-    <a href="https://medium.com/p/6413d63aa792"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/writing/claude-conjectures-dark.webp"><source media="(prefers-color-scheme: light)" srcset="assets/writing/claude-conjectures.webp"><img src="assets/writing/claude-conjectures.webp" alt="Warm paper claim card: tens of thousands of hypotheses, several hundred selected, up to $100M in funding, with a vermilion seal on the right" width="260"></picture></a>
-    <p><sub>2026-12-18</sub> <code>$100M</code><br><strong><a href="https://medium.com/p/6413d63aa792">Who will publish the misses from Claude Conjectures?</a></strong><br><sub><a href="https://medium.com/p/6413d63aa792">EN</a>&nbsp;·&nbsp;<a href="https://medium.com/p/5e7b211a4306">中文</a></sub></p>
-  </td>
-</tr>
-</table>
+Try the nine-class defect detector with a board image. ONNX Runtime Web runs the model in your browser, so the image stays on your device. The RF-DETR-L model scored **0.5397 mAP@0.5:0.95**.
+
+[Demo](https://huggingface.co/spaces/LawrenceBai/boardeye-demo) · [Results](https://huggingface.co/spaces/LawrenceBai/boardeye-results) · [Model](https://huggingface.co/LawrenceBai/boardeye)
+
+### [SignTalk](https://github.com/NextBai/signtalk) · Sign recognition
+
+The [live demo](https://huggingface.co/spaces/LawrenceBai/signtalk) combines video frames with hand landmarks to rank five candidate signs from a 15-class vocabulary.
 
 <details>
-<summary>All 11 bilingual essays (22 articles on Medium)</summary>
+<summary><strong>Chest X-ray research</strong> · Detection, classification and reporting</summary>
+
+These are research prototypes only. They are not medical devices.
+
+- **[ChestEye](https://github.com/NextBai/chesteye)** combines a RAD-DINO gate with seven detectors on VinBigData. Private mAP@0.4 was **0.274**. [Results](https://huggingface.co/spaces/LawrenceBai/chesteye-results) · [Model](https://huggingface.co/LawrenceBai/chesteye)
+- **[ChestTag](https://github.com/NextBai/chesttag)** uses LoRA adapters for 14 labels on NIH ChestX-ray14. Macro AUROC was **0.8462** on 25,596 test images. [Model](https://huggingface.co/LawrenceBai/chesttag)
+- **[ChestNote](https://github.com/NextBai/chestnote)** tests a 769-parameter gate before report generation. On 500 images, the structural score was **78.0%** against a gate-only baseline of **76.2%**. [Gate weights](https://huggingface.co/LawrenceBai/chestnote-gate)
+
+</details>
+
+## Writing
+
+I write in [English](https://nextbai.github.io/en/writing/) and [繁體中文](https://nextbai.github.io/zh/writing/) about what model evaluations can tell us and what they leave out.
+
+- [Your Model Didn't Forget. It Learned Not to Say It.](https://medium.com/@lawrens.pai/your-model-didnt-forget-it-learned-not-to-say-it-00cde6f3a6e4) · [中文](https://medium.com/@lawrens.pai/%E6%A8%A1%E5%9E%8B%E6%B2%92%E6%9C%89%E5%BF%98%E8%A8%98-%E5%8F%AA%E6%98%AF%E5%AD%B8%E6%9C%83%E4%B8%8D%E6%8F%90-b1c814d0f1e3)
+- [Seventeen AI Agents Held a Wedding. The Real Story Is Governance.](https://medium.com/p/e879c0c69d35)
+- [Radiology AI Passes the Checklist, Fails the Full Report](https://medium.com/p/2875e3ab0850) · [中文](https://medium.com/p/77a79baa5ae4)
+
+<details>
+<summary>Browse the essay archive · English and 繁體中文</summary>
 
 - **2026-12-26** — **Nine Tech Firms Just Moved Post-Quantum Cryptography Forward** · [English](https://medium.com/p/240c3542ecfd) · [中文 (八家大廠聯手，後量子密碼的時程為什麼突然提前？)](https://medium.com/p/f47dc7c63853)
 - **2026-12-25** — **Seventeen AI Agents Held a Wedding. The Real Story Is Governance.** · [English](https://medium.com/p/e879c0c69d35) · [中文 (17 個 AI agent 辦了一場婚禮，真正在談的是治理)](https://medium.com/p/e879c0c69d35)
@@ -109,19 +66,8 @@ Browse by topic: [English writing archive](https://nextbai.github.io/en/writing/
 
 </details>
 
-<table width="100%" cellspacing="0" cellpadding="0">
-<tr>
-  <td width="50%" valign="top">
-    <p><strong>Research · 7 Papers</strong></p>
-    <p>Includes a TANET 2026 conference paper, three preprints, and a CVPR 2027 submission under legal name <strong>Tung-Chu Bai</strong>.</p>
-    <p><sub><a href="https://nextbai.github.io/en/publications/">Publications</a> · <a href="https://scholar.google.com/citations?user=9VRL85sAAAAJ">Scholar</a> · <a href="https://orcid.org/0009-0006-3031-2373">ORCID</a> · <a href="https://openreview.net/profile?id=~TUNG-CHU_BAI1">OpenReview</a></sub></p>
-  </td>
-  <td width="50%" valign="top">
-    <p><strong>Stack &amp; Practice</strong></p>
-    <p>PyTorch · D-FINE · RF-DETR · YOLO · RAD-DINO · LoRA · WBF · ONNX Runtime Web · Astro</p>
-    <p><sub>Every public number maps to a script, model card, or results board; negative routes stay in the repository.</sub></p>
-  </td>
-</tr>
-</table>
+## Research & contact
 
-<p align="center"><sub>Academic papers use legal name Tung-Chu Bai (白東衢). Everything else uses Lawrence Bai. · Synced with <a href="https://nextbai.github.io/en/">nextbai.github.io</a> (2026-12-26)</sub></p>
+I publish as **Tung-Chu Bai**. My [publication list](https://nextbai.github.io/en/publications/) distinguishes conference papers, preprints and submissions.
+
+[Google Scholar](https://scholar.google.com/citations?user=9VRL85sAAAAJ) · [ORCID](https://orcid.org/0009-0006-3031-2373) · [OpenReview](https://openreview.net/profile?id=~TUNG-CHU_BAI1) · [Medium](https://medium.com/@lawrens.pai) · [X](https://x.com/Mrwhite1221)
