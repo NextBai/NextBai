@@ -28,6 +28,10 @@ Try the nine-class defect detector with a board image. ONNX Runtime Web runs the
 
 The [live demo](https://huggingface.co/spaces/LawrenceBai/signtalk) combines video frames with hand landmarks to rank five candidate signs from a 15-class vocabulary.
 
+### [Avatar Live](https://github.com/NextBai/realtime-translator-avatar-live) · Speech translation
+
+Hold a key to speak, then release it to translate into one of 16 languages. The [archived source code](https://doi.org/10.5281/zenodo.25675243) includes the browser audio pipeline and offline tests.
+
 <details>
 <summary><strong>Chest X-ray research</strong> · Detection, classification and reporting</summary>
 
