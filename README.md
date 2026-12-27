@@ -3,7 +3,7 @@
 <a href="https://nextbai.github.io/en/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-hero-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/profile-hero-light.svg"><img src="assets/profile-hero-light.svg" alt="Lawrence Bai — Computer vision and multimodal systems, numbers that survive a rerun" width="100%"></picture></a>
 
 <p><sub>
-<a href="https://nextbai.github.io/en/">Portfolio</a> ? <a href="https://nextbai.github.io/zh/">?????</a> ·
+<a href="https://nextbai.github.io/en/">Portfolio</a> · <a href="https://nextbai.github.io/zh/">中文作品集</a> ·
 <a href="https://nextbai.github.io/en/writing/">Writing (11)</a> ·
 <a href="https://nextbai.github.io/en/publications/">Publications (7)</a> ·
 <a href="https://huggingface.co/LawrenceBai">Hugging Face</a> ·
