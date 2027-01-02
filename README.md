@@ -54,6 +54,8 @@ I write in [English](https://nextbai.github.io/en/writing/) and [繁體中文](h
 <details>
 <summary>Browse the essay archive · English and 繁體中文</summary>
 
+- **2026-12-28** — **When Pushed Back, AI Gives Up the Right Answer: All 13 Models Folded** · [English](https://medium.com/p/556407a4ac25) · [中文 (AI 被反駁後就放棄正確答案：13 個模型全數翻盤)](https://medium.com/p/bde4b6575ae1)
+- **2026-12-27** — **Someone in Taiwan Noticed Your Work** · [English](https://medium.com/p/df0c597bf8a7) · [中文 (在遙遠的台灣，有人看見了你的努力)](https://medium.com/p/1275655d6915)
 - **2026-12-26** — **Nine Tech Firms Just Moved Post-Quantum Cryptography Forward** · [English](https://medium.com/p/240c3542ecfd) · [中文 (九家大廠聯手，後量子密碼的時程為什麼突然提前？)](https://medium.com/p/f47dc7c63853)
 - **2026-12-25** — **Seventeen AI Agents Held a Wedding. The Real Story Is Governance.** · [English](https://medium.com/p/e879c0c69d35) · [中文 (17 個 AI agent 辦了一場婚禮，真正在談的是治理)](https://medium.com/p/3058011c308d)
 - **2026-12-18** — **Who will publish the misses from Claude Conjectures?** · [English](https://medium.com/p/6413d63aa792) · [中文 (AI 提了數萬個假說，半年後誰會公布沒猜中的？)](https://medium.com/p/5e7b211a4306)
