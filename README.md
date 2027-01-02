@@ -35,7 +35,7 @@ Hold a key to speak, then release it to translate into one of 16 languages. The 
 <details>
 <summary><strong>Chest X-ray research</strong> · Detection, classification and reporting</summary>
 
-These are research prototypes only. They are not medical devices.
+These are research artefacts, not medical devices.
 
 - **[ChestEye](https://github.com/NextBai/chesteye)** combines a RAD-DINO gate with seven detectors on VinBigData. Private mAP@0.4 was **0.274**. [Results](https://huggingface.co/spaces/LawrenceBai/chesteye-results) · [Model](https://huggingface.co/LawrenceBai/chesteye)
 - **[ChestTag](https://github.com/NextBai/chesttag)** uses LoRA adapters for 14 labels on NIH ChestX-ray14. Macro AUROC was **0.8462** on 25,596 test images. [Model](https://huggingface.co/LawrenceBai/chesttag)
@@ -54,10 +54,11 @@ I write in [English](https://nextbai.github.io/en/writing/) and [繁體中文](h
 <details>
 <summary>Browse the essay archive · English and 繁體中文</summary>
 
-- **2026-12-26** — **Nine Tech Firms Just Moved Post-Quantum Cryptography Forward** · [English](https://medium.com/p/240c3542ecfd) · [中文 (八家大廠聯手，後量子密碼的時程為什麼突然提前？)](https://medium.com/p/f47dc7c63853)
+- **2026-12-26** — **Nine Tech Firms Just Moved Post-Quantum Cryptography Forward** · [English](https://medium.com/p/240c3542ecfd) · [中文 (九家大廠聯手，後量子密碼的時程為什麼突然提前？)](https://medium.com/p/f47dc7c63853)
 - **2026-12-25** — **Seventeen AI Agents Held a Wedding. The Real Story Is Governance.** · [English](https://medium.com/p/e879c0c69d35) · [中文 (17 個 AI agent 辦了一場婚禮，真正在談的是治理)](https://medium.com/p/3058011c308d)
 - **2026-12-18** — **Who will publish the misses from Claude Conjectures?** · [English](https://medium.com/p/6413d63aa792) · [中文 (AI 提了數萬個假說，半年後誰會公布沒猜中的？)](https://medium.com/p/5e7b211a4306)
 - **2026-12-16** — **Radiology AI Passes the Checklist, Fails the Full Report** · [English](https://medium.com/p/2875e3ab0850) · [中文 (放射科 AI：窄清單漂亮，完整報告近全錯)](https://medium.com/p/77a79baa5ae4)
+- **2026-12-15** — **Google ATLAS 2.0: 9 in 10 AI Chats Aren’t About Work** · [English](https://medium.com/p/26c3fdee6a76) · [中文 (Google ATLAS 2.0：6,000 萬筆 AI 對話，近九成不在工作)](https://medium.com/p/ccbd415350cc)
 - **2026-12-14** — **DeepSeek-V4.1-Flash-1214: A 475 GB Model Called Flash** · [English](https://medium.com/p/00ff618f46c0) · [中文 (DeepSeek V4.1-Flash-1214：475 GB 的 Flash)](https://medium.com/p/d32226a38401)
 - **2026-12-13** — **Which 64? The GPT-6.3 Astra Score Nobody Shows You** · [English](https://medium.com/p/3c0a451009be) · [中文 (GPT-6.3 Astra：哪一個 64 分？)](https://medium.com/p/02b9b23f8e48)
 - **2026-12-10** — **Your Model Didn't Forget. It Learned Not to Say It.** · [English](https://medium.com/@lawrens.pai/your-model-didnt-forget-it-learned-not-to-say-it-00cde6f3a6e4) · [中文 (模型沒有忘記，只是學會不提)](https://medium.com/@lawrens.pai/%E6%A8%A1%E5%9E%8B%E6%B2%92%E6%9C%89%E5%BF%98%E8%A8%98-%E5%8F%AA%E6%98%AF%E5%AD%B8%E6%9C%83%E4%B8%8D%E6%8F%90-b1c814d0f1e3)
